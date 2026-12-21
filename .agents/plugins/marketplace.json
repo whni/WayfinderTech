@@ -1,0 +1,20 @@
+{
+  "name": "wayfindertech",
+  "interface": {
+    "displayName": "WayfinderTech"
+  },
+  "plugins": [
+    {
+      "name": "wayfinderai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/wayfinderai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
