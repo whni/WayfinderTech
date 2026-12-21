@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "wayfinderai",
-  "version": "0.9.11",
+  "version": "0.9.12",
   "description": "整理茶咖访谈、制作双语稿与十节报告，准备三表数据。仅在已有授权工具可用时写入 Lark。",
   "author": {
     "name": "Wayfinder"

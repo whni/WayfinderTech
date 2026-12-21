@@ -56,7 +56,7 @@ async function request({name,args},tool,input){
     }
   }
   try{
-    await rpc('initialize',{clientInfo:{name:'wayfinder_desktop',version:'0.9.11'},capabilities:{experimentalApi:true}})
+    await rpc('initialize',{clientInfo:{name:'wayfinder_desktop',version:'0.9.12'},capabilities:{experimentalApi:true}})
     const threadId=(await rpc('thread/start',{ephemeral:true})).thread.id
     const rows=(await rpc('mcpServerStatus/list',{threadId,serverName:name})).data
     const server=rows.find(x=>x.name===name)
